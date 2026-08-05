@@ -41,6 +41,8 @@ Gosto muito de desenvolvimento de software, principalmente na criação de aplic
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,flutter,dart,py,django,fastapi,nodejs,java,c,mysql,postgres,figma,git,github,vscode&perline=7" alt="Tecnologias" />
   </a>
+  <br/><br/>
+  <img src="https://img.shields.io/badge/Antigravity%20IDE-0D1117?style=for-the-badge&logo=google&logoColor=4285F4&labelColor=161B22&color=58A6FF" alt="Antigravity IDE" />
 </div>
 
 ---
