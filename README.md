@@ -35,7 +35,7 @@ Gosto muito de desenvolvimento de software, principalmente na criação de aplic
 
 ---
 
-<h3 align="center" translate="no" class="notranslate">Linguagens e Tecnologias</h3>
+<h3 align="center">Linguagens e Tecnologias</h3>
 
 <div align="center">
   <a href="https://skillicons.dev">
@@ -45,7 +45,7 @@ Gosto muito de desenvolvimento de software, principalmente na criação de aplic
 
 ---
 
-<h3 align="center" translate="no" class="notranslate">Estatísticas</h3>
+<h3 align="center">Estatísticas</h3>
 
 <div align="center">
   <a href="https://github.com/luilma-dev">
