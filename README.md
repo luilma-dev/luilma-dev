@@ -42,18 +42,10 @@ Gosto muito de desenvolvimento de software, principalmente na criação de aplic
 ### Estatísticas
 
 <div align="left">
-  <table>
-    <tr>
-      <td>
-        <a href="https://github.com/luilma-dev">
-          <img height="175em" src="https://github-readme-stats.vercel.app/api?username=luilma-dev&show_icons=true&theme=tokyonight&hide_border=false&border_color=30363d&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&locale=pt-br" alt="Estatísticas do GitHub" />
-        </a>
-      </td>
-      <td>
-        <a href="https://github.com/luilma-dev">
-          <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luilma-dev&layout=compact&theme=tokyonight&hide_border=false&border_color=30363d&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&locale=pt-br" alt="Linguagens mais usadas" />
-        </a>
-      </td>
-    </tr>
-  </table>
+  <a href="https://github.com/luilma-dev">
+    <img height="175em" src="https://github-stats-extended.vercel.app/api?username=luilma-dev&show_icons=true&theme=tokyonight&hide_border=false&border_color=30363d&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&locale=pt-br" alt="Estatísticas do GitHub" />
+  </a>
+  <a href="https://github.com/luilma-dev">
+    <img height="175em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=luilma-dev&layout=compact&theme=tokyonight&hide_border=false&border_color=30363d&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&locale=pt-br" alt="Linguagens mais usadas" />
+  </a>
 </div>
