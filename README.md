@@ -29,17 +29,17 @@ Gosto muito de desenvolvimento de software, principalmente na criação de aplic
 
 ---
 
-### Linguagens e Tecnologias
+### 💻 Linguagens e Tecnologias
 
 <div align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,flutter,dart,py,django,fastapi,nodejs,java,c,mysql,postgres,figma,git,github,vscode" alt="Tecnologias" />
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,flutter,dart,py,django,fastapi,nodejs,java,c,mysql,postgres,figma,git,github,vscode&perline=7" alt="Tecnologias" />
   </a>
 </div>
 
 ---
 
-### Estatísticas
+### 📊 Estatísticas
 
 <div align="left">
   <a href="https://github.com/luilma-dev">
