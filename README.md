@@ -38,10 +38,9 @@ Gosto muito de desenvolvimento de software, principalmente na criação de aplic
 <h3 align="center">Linguagens e Tecnologias</h3>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,flutter,dart" alt="Frontend & Mobile" /><br/>
-  <img src="https://skillicons.dev/icons?i=py,django,fastapi,nodejs,java,c,mysql" alt="Backend & Database" /><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,figma,git,github,vscode" alt="Tools" />
-  <img src="https://raw.githubusercontent.com/luilma-dev/luilma-dev/main/assets/antigravity.svg" width="48" height="48" alt="Antigravity" valign="top" />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,flutter,dart,py,django,fastapi,nodejs,java,c,mysql,postgres,figma,git,github,vscode&perline=7" alt="Tecnologias" />
+  </a>
 </div>
 
 ---
