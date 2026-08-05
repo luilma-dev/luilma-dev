@@ -1,6 +1,6 @@
 # Olá, meu nome é Cauã!
 
-🎓 Estudante de Ciência da Computação na FACI Wyden  
+🎓 Estudante de Ciência da Computação na FACI Wyden - 4º Semestre
 💻 Full-Stack & Mobile Developer 
 🎨 UI/UX Design e criação de interfaces digitais  
 📍 Belém - PA
