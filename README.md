@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👨‍💻 Cauã Lima
+# Cauã Lima
 
 <p align="center">
   <img src="https://img.shields.io/badge/FullStack%20%26%20Mobile%20Developer-0D1117?style=for-the-badge&logoColor=white&labelColor=161B22&color=58A6FF" alt="Cargo" />
@@ -20,7 +20,7 @@ Gosto muito de desenvolvimento de software, principalmente na criação de aplic
 
 <div align="center">
   <a href="mailto:caullima54@gmail.com">
-    <img src="https://img.shields.io/badge/Email-caullima54@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-caullima54%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   <a href="https://www.linkedin.com">
     <img src="https://img.shields.io/badge/LinkedIn-Em%20breve-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
@@ -35,7 +35,7 @@ Gosto muito de desenvolvimento de software, principalmente na criação de aplic
 
 ---
 
-### Linguagens e Tecnologias
+<h3 align="center">Linguagens e Tecnologias</h3>
 
 <div align="center">
   <a href="https://skillicons.dev">
@@ -45,13 +45,13 @@ Gosto muito de desenvolvimento de software, principalmente na criação de aplic
 
 ---
 
-### Estatísticas
+<h3 align="center">Estatísticas</h3>
 
 <div align="center">
   <a href="https://github.com/luilma-dev">
-    <img height="175em" src="https://github-stats-extended.vercel.app/api?username=luilma-dev&show_icons=true&theme=tokyonight&hide_border=false&border_color=30363d&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&locale=pt-br" alt="Estatísticas do GitHub" />
+    <img height="170em" src="https://github-stats-extended.vercel.app/api?username=luilma-dev&show_icons=true&theme=tokyonight&hide_border=false&border_color=30363d&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&locale=pt-br" alt="Estatísticas do GitHub" />
   </a>
   <a href="https://github.com/luilma-dev">
-    <img height="175em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=luilma-dev&layout=compact&theme=tokyonight&hide_border=false&border_color=30363d&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&locale=pt-br" alt="Linguagens mais usadas" />
+    <img height="170em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=luilma-dev&layout=compact&theme=tokyonight&hide_border=false&border_color=30363d&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&locale=pt-br" alt="Linguagens mais usadas" />
   </a>
 </div>
