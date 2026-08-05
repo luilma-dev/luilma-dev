@@ -63,7 +63,6 @@ em programação e design.
 
 ## 📫 Contato
 
-caullima54@gmail.com
+LinkedIn: Em breve...
+Email: caullima54@gmail.com
 
-LinkedIn: [seu link]  
-Email: [seu email]
