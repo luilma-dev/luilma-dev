@@ -29,7 +29,7 @@ Gosto muito de desenvolvimento de software, principalmente na criação de aplic
 
 ---
 
-### 💻 Linguagens e Tecnologias
+### Linguagens e Tecnologias
 
 <div align="left">
   <a href="https://skillicons.dev">
@@ -39,7 +39,7 @@ Gosto muito de desenvolvimento de software, principalmente na criação de aplic
 
 ---
 
-### 📊 Estatísticas
+### Estatísticas
 
 <div align="left">
   <table>
