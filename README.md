@@ -53,12 +53,28 @@ em programação e design.
 
 ## Frameworks
 
+- Django
+- Flask
+- FastAPI
+- Streamlit
 - React
 - React Native
 - Expo
 - Node.js
 - Bootstrap
 
+## Linguagens
+
+- JavaScript
+- TypeScript
+- Python
+- C
+- Java
+- Dart
+- HTML
+- CSS
+- SQL
+  
 ---
 
 ## 📫 Contato
