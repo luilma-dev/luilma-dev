@@ -42,7 +42,7 @@ Gosto muito de desenvolvimento de software, principalmente na criação de aplic
     <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,flutter,dart,py,django,fastapi,nodejs,java,c,mysql,postgres,figma,git,github,vscode&perline=7" alt="Tecnologias" />
   </a>
   <br/><br/>
-  <img src="https://img.shields.io/badge/Antigravity%20IDE-0D1117?style=for-the-badge&logo=google&logoColor=4285F4&labelColor=161B22&color=58A6FF" alt="Antigravity IDE" />
+  <img src="https://img.shields.io/badge/Antigravity-181824?style=for-the-badge&logo=googlegemini&logoColor=4285F4" alt="Antigravity" />
 </div>
 
 ---
