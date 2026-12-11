@@ -4,7 +4,7 @@
 
 **Full-Stack Developer & UI/UX Designer** · Belém, Brazil
 
-Computer Science undergraduate (**4th semester**, FACI Wyden) building end-to-end web systems, REST APIs, and design-driven interfaces for real-world businesses.
+Computer Science undergraduate (**4th semester**, FACI Wyden) building end-to-end web systems, REST APIs, and design-driven interfaces for real-world operational challenges.
 
 <br/>
 
@@ -12,7 +12,7 @@ Computer Science undergraduate (**4th semester**, FACI Wyden) building end-to-en
   <img src="https://img.shields.io/badge/Email-caullima54%40gmail.com-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/>
 </a>
 <a href="https://luilma-dev.github.io/TRANSCOM/">
-  <img src="https://img.shields.io/badge/Live%20Project-Transcom%20Web-161B22?style=for-the-badge&logo=vercel&logoColor=58A6FF" alt="Live Project"/>
+  <img src="https://img.shields.io/badge/Preview-Transcom%20Web-161B22?style=for-the-badge&logo=vercel&logoColor=58A6FF" alt="Transcom Web Preview"/>
 </a>
 
 </div>
@@ -21,25 +21,29 @@ Computer Science undergraduate (**4th semester**, FACI Wyden) building end-to-en
 
 ### About
 
-- **Focus:** Full-stack TypeScript architectures, REST APIs, relational data modeling, and responsive UI/UX systems.
-- **Current work:** Designing and building an internal ERP platform and institutional web presence for the logistics sector.
-- **Approach:** Clean codebases, documented product decisions, design tokens, and automated end-to-end verification.
+- **Experience & Initiative:** Working for **3 months as an Administrative Assistant (Young Apprentice)** at **Transcom**, where day-to-day contact with logistics and financial routines led me to take the initiative of designing their institutional website and starting the architecture of an internal ERP system.
+- **Technical Focus:** Full-stack TypeScript architectures, REST APIs, relational data modeling, and responsive UI/UX systems.
+- **Approach:** Clean codebases, documented product discovery, design tokens, and automated end-to-end verification.
 
 ---
 
 ### Featured Projects
 
+> Applied projects initiated alongside my role at **Transcom** — combining real business context with modern full-stack engineering.
+
 <table>
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/luilma-dev/ERP-TRANSCOM">ERP-TRANSCOM</a></h4>
-      <p>Custom full-stack ERP monorepo (<code>@transcom/web</code> &amp; <code>@transcom/api</code>) built to centralize financial operations, accounts payable, access control, and legacy integrations.</p>
+      <p><em>Status: In Active Development (Pre-production / Unofficial Initiative)</em></p>
+      <p>Full-stack ERP monorepo (<code>@transcom/web</code> &amp; <code>@transcom/api</code>) currently being designed and built to centralize financial workflows, accounts payable, and access control—aimed at gradually replacing redundant spreadsheets and manual processes.</p>
       <p><strong>Architecture:</strong> Next.js 16, NestJS 12, Prisma, PostgreSQL, Docker Compose, OpenAPI/Swagger, Vitest &amp; Playwright E2E.</p>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/luilma-dev/TRANSCOM">TRANSCOM — Institutional Site</a></h4>
-      <p>Production website for <strong>Transcom Transportes &amp; Comércio</strong> (refrigerated &amp; frozen cargo logistics), built with a custom Bento &amp; Pill design system and automated static deployment.</p>
-      <p><strong>Stack:</strong> Next.js 15, React 19, TypeScript, Tailwind CSS, GitHub Actions &amp; Pages (<a href="https://luilma-dev.github.io/TRANSCOM/">live demo</a>).</p>
+      <p><em>Status: Built &amp; Published on GitHub Pages (Independent Initiative)</em></p>
+      <p>Institutional website designed and built for <strong>Transcom Transportes &amp; Comércio</strong> (refrigerated &amp; frozen cargo logistics), featuring a custom Bento &amp; Pill design system and automated static deployment.</p>
+      <p><strong>Stack:</strong> Next.js 15, React 19, TypeScript, Tailwind CSS, GitHub Actions &amp; Pages (<a href="https://luilma-dev.github.io/TRANSCOM/">live preview</a>).</p>
     </td>
   </tr>
 </table>
