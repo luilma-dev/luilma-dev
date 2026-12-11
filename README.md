@@ -1,4 +1,3 @@
-
 <div align="center">
 
 # Cauã Lima
@@ -21,7 +20,7 @@ I'm passionate about software development, with a particular interest in buildin
 
 I enjoy turning ideas into real-world projects, exploring new technologies, and continuously improving my programming skills, problem-solving abilities, and understanding of software architecture.
 
-Beyond academics, I dedicate my time to developing personal projects, experimenting with different frameworks, and expanding my knowledge of modern software development.
+Beyond academics, I dedicate my time to developing real-world projects, experimenting with different frameworks, and expanding my knowledge of modern software development.
 
 <br/>
 
@@ -37,6 +36,17 @@ Beyond academics, I dedicate my time to developing personal projects, experiment
     <img src="https://img.shields.io/github/stars/luilma-dev?label=Stars&style=for-the-badge&color=2ea44f&logo=github" alt="Stars"/>
   </a>
 </div>
+
+---
+
+<h3 align="center">Featured Projects</h3>
+
+#### Transcom Ecosystem (Real-World Logistics & Business)
+
+| Project | Role | Stack | Status | Links |
+| --- | --- | --- | --- | --- |
+| **[ERP-TRANSCOM](https://github.com/luilma-dev/ERP-TRANSCOM)** | Custom ERP monorepo (`@transcom/web` & `@transcom/api`) for financial and operational management | Next.js, NestJS, Prisma, PostgreSQL, TypeScript, Docker, Playwright | Active Development | [Repository](https://github.com/luilma-dev/ERP-TRANSCOM) |
+| **[TRANSCOM](https://github.com/luilma-dev/TRANSCOM)** | Institutional website for Transcom Transportes & Comércio (refrigerated & frozen cargo) | Next.js 15, React 19, TypeScript, Tailwind CSS | Live | [Repository](https://github.com/luilma-dev/TRANSCOM) · [Live Site](https://luilma-dev.github.io/TRANSCOM/) |
 
 ---
 
